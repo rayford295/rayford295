@@ -9,7 +9,7 @@
 
 - 🔭 I’m currently researching **AI4Science**, **GeoAI**, **Spatial Data Science**, and **Autonomous GeoAI Science**
 - 📚 I earned my **Master's degree in Spatial Data Science** from the **University of Southern California**
-- 🌎 I’m open to **collaborations** across domains: geography, AI, environment, public health, disaster management...
+- 🌎 I’m open to **collaborations** across domains: GIScience, AI, environment, public health, disaster management...
 - 💬 Ask me about **AI4GIS**, **Remote Sensing**, **Multimodal Learning**, or **Disaster Resilience**
 - 📫 Reach me at: `yyf990925@gmail.com`
 ---
