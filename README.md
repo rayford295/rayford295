@@ -11,6 +11,7 @@
 - 📚 I earned my **Master's degree in Spatial Data Science** from the **University of Southern California**
 - 🌎 I’m open to **collaborations** across domains: GIScience, AI, Computer Vision, disaster management...
 - 💬 Ask me about **AI4GIS**, **Remote Sensing**, **Multimodal Learning**, or **Disaster Resilience**
+- ✨ *Slogan:* **“Transcending the screen — making the real world our playground of intelligence.”**
 - 📫 Reach me at: `yyf990925@gmail.com`
 ---
 
