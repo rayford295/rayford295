@@ -16,6 +16,28 @@
 - ❤️ Sharing life and love with [@Jeccychen310](https://github.com/Jeccychen310).
 - 📫 Reach me at: `yyf990925@gmail.com`
 ---
+
+<!-- Couple profile -->
+### ❤️ Better Together
+
+<p align="center">
+  <a href="https://github.com/rayford295"><img src="https://github.com/rayford295.png?size=160" width="80" height="80" alt="Yifan Yang's GitHub avatar" /></a>
+  &nbsp; ❤️ &nbsp;
+  <a href="https://github.com/Jeccychen310"><img src="https://github.com/Jeccychen310.png?size=160" width="80" height="80" alt="Jeccy's GitHub avatar" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/rayford295">Yifan</a> &amp; <a href="https://github.com/Jeccychen310">Jeccy</a>
+</p>
+<p align="center">
+  <a href="https://github.com/Jeccychen310">
+  </a>
+</p>
+<p align="center">
+</p>
+<!-- /Couple profile -->
+
+---
+
 <!-- 🌐 Research Interests: GeoAI for Disaster Resilience -->
 <p align="center">
   <img src="https://github.com/rayford295/rayford295/blob/main/Research%20Interests%20-%20GeoAI%20for%20Disaster%20Resilience.png?raw=true"
@@ -73,3 +95,4 @@
 ---
 
 _✨ This profile README is auto-displayed from the `rayford295/rayford295` special repo._
+
