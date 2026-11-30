@@ -13,29 +13,7 @@
 - 🌎 I’m open to **collaborations** across domains: GIScience, AI, Computer Vision, disaster management...
 - 💬 Ask me about **AI4Science**, **Generative AI**, **Multimodal Learning**, or **Disaster Resilience**
 - ✨ *Slogan:* **“Transcending the screen — making the real world our playground of intelligence.”**
-- ❤️ Sharing life and love with [@Jeccychen310](https://github.com/Jeccychen310).
 - 📫 Reach me at: `yyf990925@gmail.com`
----
-
-<!-- Couple profile -->
-### ❤️ Better Together
-
-<p align="center">
-  <a href="https://github.com/rayford295"><img src="https://github.com/rayford295.png?size=160" width="80" height="80" alt="Yifan Yang's GitHub avatar" /></a>
-  &nbsp; ❤️ &nbsp;
-  <a href="https://github.com/Jeccychen310"><img src="https://github.com/Jeccychen310.png?size=160" width="80" height="80" alt="Jeccy's GitHub avatar" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/rayford295">Yifan</a> &amp; <a href="https://github.com/Jeccychen310">Jeccy</a>
-</p>
-<p align="center">
-  <a href="https://github.com/Jeccychen310">
-  </a>
-</p>
-<p align="center">
-</p>
-<!-- /Couple profile -->
-
 ---
 
 <!-- 🌐 Research Interests: GeoAI for Disaster Resilience -->
@@ -96,3 +74,17 @@
 
 _✨ This profile README is auto-displayed from the `rayford295/rayford295` special repo._
 
+---
+
+<!-- Couple profile -->
+### ❤️ Better Together
+
+<p align="center">
+  <a href="https://github.com/rayford295"><img src="https://github.com/rayford295.png?size=160" width="80" height="80" alt="Yifan Yang's GitHub avatar" /></a>
+  &nbsp; ❤️ &nbsp;
+  <a href="https://github.com/Jeccychen310"><img src="https://github.com/Jeccychen310.png?size=160" width="80" height="80" alt="Jeccy's GitHub avatar" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/rayford295">Yifan</a> &amp; <a href="https://github.com/Jeccychen310">Jeccy</a>
+</p>
+<!-- /Couple profile -->
