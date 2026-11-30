@@ -13,6 +13,7 @@
 - 🌎 I’m open to **collaborations** across domains: GIScience, AI, Computer Vision, disaster management...
 - 💬 Ask me about **AI4Science**, **Generative AI**, **Multimodal Learning**, or **Disaster Resilience**
 - ✨ *Slogan:* **“Transcending the screen — making the real world our playground of intelligence.”**
+- ❤️ Sharing life and love with [@Jeccychen310](https://github.com/Jeccychen310).
 - 📫 Reach me at: `yyf990925@gmail.com`
 ---
 <!-- 🌐 Research Interests: GeoAI for Disaster Resilience -->
