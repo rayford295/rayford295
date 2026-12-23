@@ -1,25 +1,28 @@
 <!-- GitHub Profile README for rayford295 -->
 
 <h1 align="center">Hi there 👋, I'm Yifan Yang</h1>
-<h3 align="center">Ph.D. Candidate @ Texas A&M University</h3>
+<h3 align="center">Ph.D. Candidate at Texas A&amp;M University · AI for Science</h3>
 
 ---
 
 ### 🌟 About Me
 
-- 🔭 I’m currently researching **AI4Science**, **GeoAI**, **Disaster Resilience**, **Generative AI**, and **Agentic AI**
-- 🧭 I am translating disaster GeoAI, street-view damage assessment, and multimodal spatial intelligence into auditable evidence workflows for insurers, governments, adjusters, and recovery teams
-- 📚 I earned my **Master's degree in Spatial Data Science** from the **University of Southern California**
-- 🌎 I’m open to **collaborations** across domains: GIScience, AI, Computer Vision, disaster management...
-- 💬 Ask me about **AI4Science**, **Generative AI**, **Multimodal Learning**, or **Disaster Resilience**
-- ✨ *Slogan:* **“Transcending the screen — making the real world our playground of intelligence.”**
-- 📫 Reach me at: `yyf990925@gmail.com`
+I’m a final-year Ph.D. candidate in Geography at [Texas A&M University](https://www.tamu.edu/), advised by [Dr. Lei Zou](https://www.geoearlab.com/people) in the [GEAR Lab](https://www.geoearlab.com/). My research focuses on **AI for Science**. I want to bring AI from the world of bits to real problems in the world of atoms that have been beyond its reach.
+
+I build **autonomous and accountable AI systems** that reason from incomplete or conflicting observations, adapt to unfamiliar settings, and flag when the evidence is insufficient. Disaster assessment is my current testbed. I combine satellite, drone, and street-view imagery to assess what changed and give decision-makers evidence they can inspect.
+
+I founded [AutonomousGeoAI4Science](https://autogeoai4sci.github.io/), an open community for papers, tools, benchmarks, and collaboration. I lead [Rayford AI Lab](https://rayford-ai.com/), where I share projects, live demos, papers, and code.
+
+- **Research interests** · Multimodal reasoning, generalization across real-world settings, accountable AI agents, and autonomous AI.
+- **Education** · M.S. in Spatial Data Science, University of Southern California.
+- **Collaboration** · I’m open to collaborations in AI for Science, multimodal AI, computer vision, and spatial science.
+- **Contact** · [yyf990925@gmail.com](mailto:yyf990925@gmail.com)
+
 ---
 
-<!-- 🌐 Research Interests: GeoAI for Disaster Resilience -->
 <p align="center">
-  <img src="https://github.com/rayford295/rayford295/blob/main/Research%20Interests%20-%20GeoAI%20for%20Disaster%20Resilience.png?raw=true"
-       alt="Research interests: GeoAI for disaster resilience, organized around spatiotemporal complementarity, place specificity vs. transferability, accountability, and place-based decision support" width="1000"/>
+  <img src="https://rayford295.github.io/images/ai-for-science-autonomous-ai.png"
+       alt="AI for Science connects multimodal reasoning, generalization across settings, accountable AI agents, and autonomous AI." width="1000"/>
 </p>
 
 ---
@@ -67,7 +70,7 @@
 ### 🌐 Let's Connect
 
 - 🌐 Personal Website: [rayford295.github.io](https://rayford295.github.io/)
-- 🚀 Rayford AI: [rayford-ai.com](https://rayford-ai.com/)
+- 🚀 Rayford AI Lab: [rayford-ai.com](https://rayford-ai.com/)
 - 🧭 AutonomousGeoAI4Science: [autogeoai4sci.github.io](https://autogeoai4sci.github.io/)
 - 💼 LinkedIn: [Yifan Yang](https://www.linkedin.com/in/yifan-yang-14a898186/)
 ---
