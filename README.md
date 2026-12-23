@@ -14,7 +14,7 @@ I build **autonomous and accountable AI systems** that reason from incomplete or
 I founded [AutonomousGeoAI4Science](https://autogeoai4sci.github.io/), an open community for papers, tools, benchmarks, and collaboration. I lead [Rayford AI Lab](https://rayford-ai.com/), where I share projects, live demos, papers, and code.
 
 - **Research interests** · Multimodal reasoning, generalization across real-world settings, accountable AI agents, and autonomous AI.
-- **Education** · M.S. in Spatial Data Science, University of Southern California.
+- **Education** · M.S. in Spatial Data Science, University of Southern California · B.S. in Software Engineering, Hainan University.
 - **Collaboration** · I’m open to collaborations in AI for Science, multimodal AI, computer vision, and spatial science.
 - **Contact** · [yyf990925@gmail.com](mailto:yyf990925@gmail.com)
 
